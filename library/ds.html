@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة Data Structures — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة Data Structures على awlsatr: ١٥ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/beshoy-blueprint/manifest.webmanifest">
+<link rel="icon" href="/beshoy-blueprint/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/beshoy-blueprint/icons/icon-192.png">
+<link rel="stylesheet" href="/beshoy-blueprint/assets/style.css?v=29e66c6c">
+<link rel="canonical" href="https://awlsatr.vercel.app/library/ds.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="awlsatr">
+<meta property="og:title" content="مكتبة Data Structures — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة Data Structures على awlsatr: ١٥ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://awlsatr.vercel.app/library/ds.html">
+<meta property="og:image" content="https://awlsatr.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="l1GbLqO6gKyeshT5ocOyaZpPLc-JWwtTpxHZ7iXTADE">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/beshoy-blueprint/">
+      <span class="script">awlsatr</span>
+      <span class="bar"></span>
+      <span class="who"><b>AWLSATR</b><span>Learn to code, from the first line.</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/beshoy-blueprint/">الرئيسية</a>
+      <a href="/beshoy-blueprint/courses.html">الكورسات</a>
+      <a href="/beshoy-blueprint/paths.html">المسارات</a>
+      <a href="/beshoy-blueprint/roadmap.html">المسار</a>
+      <a href="/beshoy-blueprint/library.html" class="on">المكتبة</a>
+      <a href="/beshoy-blueprint/challenges.html">التحديات</a>
+      <a href="/beshoy-blueprint/projects.html">المشاريع</a>
+      <a href="/beshoy-blueprint/dashboard.html">لوحتي</a>
+      <a href="/beshoy-blueprint/progress.html">تقدّمي</a>
+      <a href="/beshoy-blueprint/achievements.html">إنجازاتي</a>
+      <a href="/beshoy-blueprint/skills.html">مهاراتي</a>
+      <a href="/beshoy-blueprint/mistakes.html">أخطائي</a>
+      <a href="/beshoy-blueprint/works.html">أعمالي</a>
+      <a href="/beshoy-blueprint/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <button class="bpburger" id="bpBurger" type="button" aria-expanded="false" aria-controls="bpMNav" aria-label="القائمة">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/beshoy-blueprint/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/beshoy-blueprint/register.html">اعمل حساب</a><a class="btn ghost sec" href="/beshoy-blueprint/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+  <div class="bpmnav" id="bpMNav" hidden>
+    <div class="bpmnavin">
+      <a href="/beshoy-blueprint/">الرئيسية</a>
+      <a href="/beshoy-blueprint/courses.html">الكورسات</a>
+      <a href="/beshoy-blueprint/paths.html">المسارات</a>
+      <a href="/beshoy-blueprint/roadmap.html">المسار</a>
+      <a href="/beshoy-blueprint/library.html" class="on">المكتبة</a>
+      <a href="/beshoy-blueprint/challenges.html">التحديات</a>
+      <a href="/beshoy-blueprint/projects.html">المشاريع</a>
+      <a href="/beshoy-blueprint/dashboard.html">لوحتي</a>
+      <a href="/beshoy-blueprint/progress.html">تقدّمي</a>
+      <a href="/beshoy-blueprint/achievements.html">إنجازاتي</a>
+      <a href="/beshoy-blueprint/skills.html">مهاراتي</a>
+      <a href="/beshoy-blueprint/mistakes.html">أخطائي</a>
+      <a href="/beshoy-blueprint/works.html">أعمالي</a>
+      <a href="/beshoy-blueprint/about.html">عن المنصة</a>
+      <div class="bpmnavauth">
+        <a class="btn gold" href="/beshoy-blueprint/register.html">اعمل حساب</a>
+        <a class="btn ghost" href="/beshoy-blueprint/login.html">سجّل دخول</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/beshoy-blueprint/">الرئيسية</a> / <a href="/beshoy-blueprint/library.html">المكتبة</a> / <span dir="ltr">Data Structures</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; أساسيات الأنظمة</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">Data Structures</span></h1>
+      <p>كل عنصر هنا ليه شرح وكود جاهز، وممكن تفتح الدرس اللي بيشرحه.</p>
+      <p class="small" style="margin-top:8px">المصفوفات والستاك والشجرة والجراف &#183; ١٥ عنصر في ٣ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/beshoy-blueprint/courses/ds.html">كورس Data Structures</a><a class="btn ghost" href="/beshoy-blueprint/learn/ds/01.html">ابدأ من الدرس الأول</a><a class="btn ghost" href="/beshoy-blueprint/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>١٥</b><span>عنصر</span></div>
+      <div><b>٣</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">جاهز</b><span>كورس كامل</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">Data Structures</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">١٥ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="الهياكل الأساسية">الهياكل الأساسية</span><span class="chip" data-cat="التعقيد">التعقيد</span><span class="chip" data-cat="البحث">البحث</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="الهياكل الأساسية">الهياكل الأساسية <span class="small">(١١)</span></h3>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="المصفوفة array عناصر متتالية في الذاكرة، بتوصل لأي عنصر بفهرسه في خطوة واحدة. لما تعرف عدد العناصر أو تحتاج وصول سريع بالفهرس. const a = [10, 20, 30];
+console.log(a[1]); // 20 الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المصفوفة Array</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const a = [10, 20, 30];
+console.log(a[1]); // 20</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>عناصر متتالية في الذاكرة، بتوصل لأي عنصر بفهرسه في خطوة واحدة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تعرف عدد العناصر أو تحتاج وصول سريع بالفهرس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/learn/ds/01.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="القايمة المترابطة linked list كل عنصر فيه القيمة ولينك للعنصر اللي بعده. لإضافة وحذف كتير من الأول أو النص. class node {
+  constructor(v, next = null) { this.v = v; this.next = next; }
+}
+const head = new node(1, new node(2)); الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">القايمة المترابطة Linked List</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Node {
+  constructor(v, next = null) { this.v = v; this.next = next; }
+}
+const head = new Node(1, new Node(2));</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كل عنصر فيه القيمة ولينك للعنصر اللي بعده.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لإضافة وحذف كتير من الأول أو النص.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/ds.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Data Structures</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="الستاك stack آخر حاجة تدخل أول حاجة تخرج (lifo). للرجوع في المتصفح وحل الأقواس والـundo. const stack = [];
+stack.push(&#x27;a&#x27;);
+stack.push(&#x27;b&#x27;);
+console.log(stack.pop()); // &#x27;b&#x27; الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الستاك Stack</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const stack = [];
+stack.push('a');
+stack.push('b');
+console.log(stack.pop()); // 'b'</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>آخر حاجة تدخل أول حاجة تخرج (LIFO).</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للرجوع في المتصفح وحل الأقواس والـundo.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/ds.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Data Structures</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="الطابور queue أول حاجة تدخل أول حاجة تخرج (fifo). لطابور المهام أو انتظار الطلبات. const q = [];
+q.push(&#x27;task1&#x27;);
+q.push(&#x27;task2&#x27;);
+console.log(q.shift()); // &#x27;task1&#x27; الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الطابور Queue</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const q = [];
+q.push('task1');
+q.push('task2');
+console.log(q.shift()); // 'task1'</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>أول حاجة تدخل أول حاجة تخرج (FIFO).</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطابور المهام أو انتظار الطلبات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/learn/ds/09.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٩</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="جدول التجزئة hash table بيخزّن قيمة تحت مفتاح، والبحث بيقرب من خطوة واحدة. للبحث السريع بعدد كبير من العناصر. const map = new map();
+map.set(&#x27;html&#x27;, 28);
+console.log(map.get(&#x27;html&#x27;)); // 28 الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">جدول التجزئة Hash Table</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const map = new Map();
+map.set('html', 28);
+console.log(map.get('html')); // 28</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيخزّن قيمة تحت مفتاح، والبحث بيقرب من خطوة واحدة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للبحث السريع بعدد كبير من العناصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/learn/ds/16.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ١٦</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="الشجرة tree عُقد ليها أب وأبناء، من غير دورات. لتمثيل الملفات أو القوائم الهرمية. const tree = { name: &#x27;root&#x27;, children: [{ name: &#x27;a&#x27; }, { name: &#x27;b&#x27; }] }; الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الشجرة Tree</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const tree = { name: 'root', children: [{ name: 'a' }, { name: 'b' }] };</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>عُقد ليها أب وأبناء، من غير دورات.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتمثيل الملفات أو القوائم الهرمية.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/learn/ds/22.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="شجرة البحث الثنائية bst شجرة مرتّبة: الأصغر شمال والأكبر يمين، فالبحث سريع. لبيانات بتتضاف وبتتدور كتير. function insert(node, v) {
+  if (!node) return { v, left: null, right: null };
+  if (v &lt; node.v) node.left = insert(node.left, v);
+  else node.right = insert(node.right, v);
+  return node;
+} الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">شجرة البحث الثنائية BST</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function insert(node, v) {
+  if (!node) return { v, left: null, right: null };
+  if (v &lt; node.v) node.left = insert(node.left, v);
+  else node.right = insert(node.right, v);
+  return node;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>شجرة مرتّبة: الأصغر شمال والأكبر يمين، فالبحث سريع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لبيانات بتتضاف وبتتدور كتير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/learn/ds/22.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٢</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="الكومة heap شجرة بيطلع منها دايمًا الأصغر (أو الأكبر) بسرعة. لطابور أولوية وأشهر k عناصر. // في javascript مفيش heap جاهز، بتتبني بمصفوفة:
+// الأب في i، والأبناء في 2i+1 و2i+2 الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الكومة Heap</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>// في JavaScript مفيش heap جاهز، بتتبني بمصفوفة:
+// الأب في i، والأبناء في 2i+1 و2i+2</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>شجرة بيطلع منها دايمًا الأصغر (أو الأكبر) بسرعة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطابور أولوية وأشهر K عناصر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/ds.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Data Structures</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="الجراف graph عُقد متوصلة بحواف، ممكن تكون موجّهة أو لا. للشبكات والخرايط والعلاقات. const g = { a: [&#x27;b&#x27;, &#x27;c&#x27;], b: [&#x27;a&#x27;], c: [&#x27;a&#x27;] }; الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الجراف Graph</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>const g = { A: ['B', 'C'], B: ['A'], C: ['A'] };</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>عُقد متوصلة بحواف، ممكن تكون موجّهة أو لا.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>للشبكات والخرايط والعلاقات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/learn/ds/27.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٧</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="المرور على الشجرة inorder وpreorder وpostorder: ترتيبات مختلفة لزيارة العُقد. لطباعة شجرة أو تحويلها لقايمة. function inorder(n, out = []) {
+  if (!n) return out;
+  inorder(n.left, out); out.push(n.v); inorder(n.right, out);
+  return out;
+} الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المرور على الشجرة</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function inorder(n, out = []) {
+  if (!n) return out;
+  inorder(n.left, out); out.push(n.v); inorder(n.right, out);
+  return out;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>inorder وpreorder وpostorder: ترتيبات مختلفة لزيارة العُقد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطباعة شجرة أو تحويلها لقايمة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/ds.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Data Structures</a></div>
+      </article>
+      <article class="codecard" data-cat="الهياكل الأساسية" data-s="إمتى تستخدم إيه اختيار الهيكل بيعتمد على العمليات الأكتر تكرارًا. قبل ما تبدأ تكتب أي كود. // بحث سريع بالمفتاح → hash table
+// ترتيب وأول/آخر عنصر → stack أو queue
+// بيانات مرتّبة بتتغير → شجرة
+// علاقات وشبكة → graph الهياكل الأساسية">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">إمتى تستخدم إيه</h3>
+          <span class="lesson">&#9670; الهياكل الأساسية</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>// بحث سريع بالمفتاح → Hash Table
+// ترتيب وأول/آخر عنصر → Stack أو Queue
+// بيانات مرتّبة بتتغير → شجرة
+// علاقات وشبكة → Graph</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>اختيار الهيكل بيعتمد على العمليات الأكتر تكرارًا.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>قبل ما تبدأ تكتب أي كود.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/ds.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Data Structures</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التعقيد">التعقيد <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="التعقيد" data-s="big-o بيوصف نمو وقت التنفيذ مع حجم البيانات. لمقارنة حلين قبل ما تختار. // o(1) وصول بالفهرس
+// o(n) لفة على كل العناصر
+// o(n^2) حلقتين متداخلتين
+// o(log n) بحث ثنائي التعقيد">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Big-O</h3>
+          <span class="lesson">&#9670; التعقيد</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>// O(1) وصول بالفهرس
+// O(n) لفة على كل العناصر
+// O(n^2) حلقتين متداخلتين
+// O(log n) بحث ثنائي</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيوصف نمو وقت التنفيذ مع حجم البيانات.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمقارنة حلين قبل ما تختار.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/ds.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Data Structures</a></div>
+      </article>
+      <article class="codecard" data-cat="التعقيد" data-s="التعقيد المكاني قد إيه ذاكرة إضافية الخوارزمية محتاجة. لما تشتغل على بيانات كبيرة. // o(1) متغيرات بسيطة
+// o(n) مصفوفة مساعدة التعقيد">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">التعقيد المكاني</h3>
+          <span class="lesson">&#9670; التعقيد</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>// O(1) متغيرات بسيطة
+// O(n) مصفوفة مساعدة</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قد إيه ذاكرة إضافية الخوارزمية محتاجة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تشتغل على بيانات كبيرة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/ds.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Data Structures</a></div>
+      </article>
+      <h3 class="libcat" data-cat="البحث">البحث <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="البحث" data-s="البحث الخطي بيلف على العناصر واحد واحد لحد ما يلاقي. لمصفوفة مش مرتّبة أو صغيرة. function find(a, x) {
+  for (let i = 0; i &lt; a.length; i++) if (a[i] === x) return i;
+  return -1;
+} البحث">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">البحث الخطي</h3>
+          <span class="lesson">&#9670; البحث</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function find(a, x) {
+  for (let i = 0; i &lt; a.length; i++) if (a[i] === x) return i;
+  return -1;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيلف على العناصر واحد واحد لحد ما يلاقي.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمصفوفة مش مرتّبة أو صغيرة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/learn/ds/05.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٥</a></div>
+      </article>
+      <article class="codecard" data-cat="البحث" data-s="البحث الثنائي بيقسم المصفوفة المرتّبة نصين كل خطوة. لمصفوفة مرتّبة وحجم كبير. function bs(a, x) {
+  let l = 0, r = a.length - 1;
+  while (l &lt;= r) {
+    const m = (l + r) &gt;&gt; 1;
+    if (a[m] === x) return m;
+    if (a[m] &lt; x) l = m + 1; else r = m - 1;
+  }
+  return -1;
+} البحث">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">البحث الثنائي</h3>
+          <span class="lesson">&#9670; البحث</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>function bs(a, x) {
+  let l = 0, r = a.length - 1;
+  while (l &lt;= r) {
+    const m = (l + r) &gt;&gt; 1;
+    if (a[m] === x) return m;
+    if (a[m] &lt; x) l = m + 1; else r = m - 1;
+  }
+  return -1;
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيقسم المصفوفة المرتّبة نصين كل خطوة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لمصفوفة مرتّبة وحجم كبير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/learn/ds/23.html" style="color:var(--gold-l);font-weight:800">&#9670; افتح الدرس ٢٣</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/beshoy-blueprint/courses/html.html">الكورسات</a><a href="/beshoy-blueprint/roadmap.html">المسار</a><a href="/beshoy-blueprint/library.html">المكتبة</a><a href="/beshoy-blueprint/challenges.html">التحديات</a><a href="/beshoy-blueprint/projects.html">المشاريع</a><a href="/beshoy-blueprint/skills.html">مهاراتي</a><a href="/beshoy-blueprint/daily.html">تحدي اليوم</a><a href="/beshoy-blueprint/offline.html">أوفلاين</a><a href="/beshoy-blueprint/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/beshoy-blueprint/ask-code.html">اسأل عن كودك</a><a href="/beshoy-blueprint/newsletter.html">النشرة الأسبوعية</a><a href="/beshoy-blueprint/login.html">تسجيل الدخول</a><a href="/beshoy-blueprint/register.html">إنشاء حساب</a><a href="/beshoy-blueprint/account.html">شهاداتي</a><a href="/beshoy-blueprint/verify.html">التحقق من شهادة</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 awlsatr — by Beshoy Hosny.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<div id="awGate" class="awgate" hidden>
+  <div class="awgate-bd"></div>
+  <div class="awgate-card" role="dialog" aria-modal="true" aria-labelledby="awGateTitle" tabindex="-1">
+    <div class="awgate-logo" aria-hidden="true">awlsatr</div>
+    <h2 id="awGateTitle">أهلًا بيك في awlsatr</h2>
+    <p class="awgate-sub">سجّل دخولك تحفظ تقدمك ودرجاتك وشهادتك على أي جهاز.</p>
+    <div class="awgate-btns">
+      <a class="btn gold" href="/beshoy-blueprint/login.html">تسجيل الدخول</a>
+      <a class="btn ghost" href="/beshoy-blueprint/register.html">إنشاء حساب</a>
+    </div>
+    <button class="awgate-skip" type="button" id="awGateSkip">كمّل من غير حساب</button>
+  </div>
+</div>
+<style>
+#awGate.awgate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px}
+#awGate[hidden]{display:none}
+#awGate .awgate-bd{position:absolute;inset:0;background:rgba(6,10,22,.72);backdrop-filter:blur(6px)}
+#awGate .awgate-card{position:relative;width:min(420px,100%);background:#0F1524;border:1px solid rgba(124,92,252,.34);
+  border-radius:18px;padding:24px 20px 18px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.6);color:#E8ECF6}
+#awGate .awgate-logo{font-family:'Great Vibes',cursive;font-size:30px;color:#C4B5FD;line-height:1;margin-bottom:10px}
+#awGate h2{margin:0 0 8px;font-size:19px;line-height:1.6;color:#F3F5FB}
+#awGate .awgate-sub{margin:0 0 18px;font-size:12.5px;line-height:1.9;color:#9AA6BF}
+#awGate .awgate-btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#awGate .awgate-btns .btn{flex:1 1 140px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+#awGate .awgate-skip{margin-top:12px;background:none;border:0;color:#A9B6CC;font:inherit;font-size:12px;
+  text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 10px;min-height:40px;border-radius:8px}
+#awGate .awgate-skip:focus{outline:none}
+#awGate .awgate-skip:focus-visible{outline:2px solid rgba(124,92,252,.7);outline-offset:2px}
+#awGate .awgate-card:focus{outline:none}
+#awGate .awgate-skip:hover{color:#CBD5E1}
+@media(max-width:360px){
+  #awGate{padding:10px}
+  #awGate .awgate-card{padding:18px 14px 12px;border-radius:14px}
+  #awGate h2{font-size:17px}
+  #awGate .awgate-logo{font-size:26px}
+}
+@media print{#awGate{display:none!important}}
+</style>
+<script>
+(function () {
+  var KEY = 'awlsatr.welcome.v1';
+  var skipPages = ['/beshoy-blueprint/certificate.html', '/beshoy-blueprint/verify.html', '/beshoy-blueprint/login.html', '/beshoy-blueprint/register.html'];
+  var el = document.getElementById('awGate');
+  if (!el) return;
+  function seen() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return true; } }
+  function mark() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+  function signedIn() {
+    try { return !!(window.BH && BH.user && BH.user()); } catch (e) { return false; }
+  }
+  function hide() { el.hidden = true; document.documentElement.style.overflow = ''; }
+  function show() {
+    el.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    var card = el.querySelector('.awgate-card');
+    if (card) { try { card.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function boot() {
+    if (seen() || signedIn()) return;
+    if (skipPages.indexOf(location.pathname) >= 0) return;
+    setTimeout(show, 500);
+  }
+  var skip = document.getElementById('awGateSkip');
+  if (skip) skip.addEventListener('click', function () { mark(); hide(); });
+  el.addEventListener('click', function (e) {
+    if (e.target && e.target.classList && e.target.classList.contains('awgate-bd')) { mark(); hide(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!el.hidden && e.key === 'Escape') { mark(); hide(); }
+  });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
+
+<script src="/beshoy-blueprint/assets/course-lessons.js?v=06e4f5c5"></script>
+<script src="/beshoy-blueprint/assets/lesson-index.js?v=7e736549"></script>
+<script src="/beshoy-blueprint/assets/config.js?v=fac5c1d3"></script>
+<script src="/beshoy-blueprint/assets/auth.js?v=9abfa4f8"></script>
+<script src="/beshoy-blueprint/assets/app.js?v=c950cd78"></script>
+<script src="/beshoy-blueprint/assets/bp_nav.js"></script>
+</body>
+</html>

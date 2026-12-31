@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://awlsatr.vercel.app/sitemap.xml

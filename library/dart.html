@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة Dart & Flutter — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة Dart & Flutter على awlsatr: ١٤ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/beshoy-blueprint/manifest.webmanifest">
+<link rel="icon" href="/beshoy-blueprint/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/beshoy-blueprint/icons/icon-192.png">
+<link rel="stylesheet" href="/beshoy-blueprint/assets/style.css?v=29e66c6c">
+<link rel="canonical" href="https://awlsatr.vercel.app/library/dart.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="awlsatr">
+<meta property="og:title" content="مكتبة Dart &amp; Flutter — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة Dart &amp; Flutter على awlsatr: ١٤ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://awlsatr.vercel.app/library/dart.html">
+<meta property="og:image" content="https://awlsatr.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="l1GbLqO6gKyeshT5ocOyaZpPLc-JWwtTpxHZ7iXTADE">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/beshoy-blueprint/">
+      <span class="script">awlsatr</span>
+      <span class="bar"></span>
+      <span class="who"><b>AWLSATR</b><span>Learn to code, from the first line.</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/beshoy-blueprint/">الرئيسية</a>
+      <a href="/beshoy-blueprint/courses.html">الكورسات</a>
+      <a href="/beshoy-blueprint/paths.html">المسارات</a>
+      <a href="/beshoy-blueprint/roadmap.html">المسار</a>
+      <a href="/beshoy-blueprint/library.html" class="on">المكتبة</a>
+      <a href="/beshoy-blueprint/challenges.html">التحديات</a>
+      <a href="/beshoy-blueprint/projects.html">المشاريع</a>
+      <a href="/beshoy-blueprint/dashboard.html">لوحتي</a>
+      <a href="/beshoy-blueprint/progress.html">تقدّمي</a>
+      <a href="/beshoy-blueprint/achievements.html">إنجازاتي</a>
+      <a href="/beshoy-blueprint/skills.html">مهاراتي</a>
+      <a href="/beshoy-blueprint/mistakes.html">أخطائي</a>
+      <a href="/beshoy-blueprint/works.html">أعمالي</a>
+      <a href="/beshoy-blueprint/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <button class="bpburger" id="bpBurger" type="button" aria-expanded="false" aria-controls="bpMNav" aria-label="القائمة">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/beshoy-blueprint/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/beshoy-blueprint/register.html">اعمل حساب</a><a class="btn ghost sec" href="/beshoy-blueprint/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+  <div class="bpmnav" id="bpMNav" hidden>
+    <div class="bpmnavin">
+      <a href="/beshoy-blueprint/">الرئيسية</a>
+      <a href="/beshoy-blueprint/courses.html">الكورسات</a>
+      <a href="/beshoy-blueprint/paths.html">المسارات</a>
+      <a href="/beshoy-blueprint/roadmap.html">المسار</a>
+      <a href="/beshoy-blueprint/library.html" class="on">المكتبة</a>
+      <a href="/beshoy-blueprint/challenges.html">التحديات</a>
+      <a href="/beshoy-blueprint/projects.html">المشاريع</a>
+      <a href="/beshoy-blueprint/dashboard.html">لوحتي</a>
+      <a href="/beshoy-blueprint/progress.html">تقدّمي</a>
+      <a href="/beshoy-blueprint/achievements.html">إنجازاتي</a>
+      <a href="/beshoy-blueprint/skills.html">مهاراتي</a>
+      <a href="/beshoy-blueprint/mistakes.html">أخطائي</a>
+      <a href="/beshoy-blueprint/works.html">أعمالي</a>
+      <a href="/beshoy-blueprint/about.html">عن المنصة</a>
+      <div class="bpmnavauth">
+        <a class="btn gold" href="/beshoy-blueprint/register.html">اعمل حساب</a>
+        <a class="btn ghost" href="/beshoy-blueprint/login.html">سجّل دخول</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/beshoy-blueprint/">الرئيسية</a> / <a href="/beshoy-blueprint/library.html">المكتبة</a> / <span dir="ltr">Dart &amp; Flutter</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; التطبيقات والألعاب</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">Dart &amp; Flutter</span></h1>
+      <p>كورس Dart &amp; Flutter دروسه بتتنزل تدريجيًا، لكن المكتبة دي جاهزة من دلوقتي: أهم الأوامر والمفاهيم بشرحها وكود جاهز تنسخه وتجربه.</p>
+      <p class="small" style="margin-top:8px">تطبيقات موبايل بواجهة واحدة &#183; ١٤ عنصر في ٧ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/beshoy-blueprint/courses/dart.html">خطة كورس Dart &amp; Flutter</a><a class="btn ghost" href="/beshoy-blueprint/courses.html">كل الكورسات</a><a class="btn ghost" href="/beshoy-blueprint/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>١٤</b><span>عنصر</span></div>
+      <div><b>٧</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">دروسه بتتنزل تدريجيًا</b><span>دروسه بتتنزل تدريجيًا</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">Dart &amp; Flutter</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">١٤ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="البيانات">البيانات</span><span class="chip" data-cat="الدوال">الدوال</span><span class="chip" data-cat="الكائنات">الكائنات</span><span class="chip" data-cat="غير المتزامن">غير المتزامن</span><span class="chip" data-cat="Flutter">Flutter</span><span class="chip" data-cat="الإعدادات">الإعدادات</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="var وfinal وconst var نوعها بيتحدد تلقائي، final تتحدد مرة واحدة وقت التشغيل، const ثابت وقت الترجمة. استخدم final افتراضيًا وconst للثوابت. var n = 5;
+final name = &#x27;beshoy&#x27;;
+const pi = 3.14; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">var وfinal وconst</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>var n = 5;
+final name = 'Beshoy';
+const pi = 3.14;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>var نوعها بيتحدد تلقائي، final تتحدد مرة واحدة وقت التشغيل، const ثابت وقت الترجمة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>استخدم final افتراضيًا وconst للثوابت.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="الأنواع dart لغة بأنواع صريحة: int وdouble وstring وbool. لما تحتاج تحدد النوع بنفسك. int age = 22;
+double rate = 4.5;
+string name = &#x27;beshoy&#x27;;
+bool ok = true; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الأنواع</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>int age = 22;
+double rate = 4.5;
+String name = 'Beshoy';
+bool ok = true;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>Dart لغة بأنواع صريحة: int وdouble وString وbool.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لما تحتاج تحدد النوع بنفسك.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="النص والدمج بين علامات تنصيص، و${} بتحط قيمة جوه النص. لبناء رسائل فيها متغيرات. final name = &#x27;beshoy&#x27;;
+print(&#x27;أهلاً $name، عمرك ${22 + 1}&#x27;); الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">النص والدمج</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>final name = 'Beshoy';
+print('أهلاً $name، عمرك ${22 + 1}');</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بين علامات تنصيص، و${} بتحط قيمة جوه النص.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لبناء رسائل فيها متغيرات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <h3 class="libcat" data-cat="البيانات">البيانات <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="البيانات" data-s="list وmap list قايمة مرتّبة، وmap مفاتيح وقيم. لقوايم الدروس وبيانات السجل. final langs = [&#x27;html&#x27;, &#x27;css&#x27;];
+final user = {&#x27;name&#x27;: &#x27;beshoy&#x27;, &#x27;age&#x27;: 22};
+print(user[&#x27;name&#x27;]); البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">List وMap</h3>
+          <span class="lesson">&#9670; البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>final langs = ['HTML', 'CSS'];
+final user = {'name': 'Beshoy', 'age': 22};
+print(user['name']);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>List قايمة مرتّبة، وMap مفاتيح وقيم.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقوايم الدروس وبيانات السجل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الدوال">الدوال <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الدوال" data-s="الدوال دالة بترجع قيمة أو void، وبتدعم قيم افتراضية. لأي منطق متكرر. int add(int a, int b) =&gt; a + b;
+void greet([string name = &#x27;يا صاحبي&#x27;]) {
+  print(&#x27;أهلاً $name&#x27;);
+} الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الدوال</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>int add(int a, int b) =&gt; a + b;
+void greet([String name = 'يا صاحبي']) {
+  print('أهلاً $name');
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>دالة بترجع قيمة أو void، وبتدعم قيم افتراضية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي منطق متكرر.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الكائنات">الكائنات <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الكائنات" data-s="الكلاسات كلاس فيه خصائص ومethods، وده أساس أي widget. لنمذجة بيانات أو مكوّنات. class student {
+  final string name;
+  student(this.name);
+  void hello() =&gt; print(&#x27;أنا $name&#x27;);
+} الكائنات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الكلاسات</h3>
+          <span class="lesson">&#9670; الكائنات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Student {
+  final String name;
+  Student(this.name);
+  void hello() =&gt; print('أنا $name');
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>كلاس فيه خصائص ومethods، وده أساس أي widget.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لنمذجة بيانات أو مكوّنات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <h3 class="libcat" data-cat="غير المتزامن">غير المتزامن <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="غير المتزامن" data-s="future وasync/await future نتيجة هتوصل بعدين، وawait بيستناها. لطلبات الشبكة وقراءة الملفات. future&lt;string&gt; load() async {
+  await future.delayed(duration(seconds: 1));
+  return &#x27;تم&#x27;;
+}
+void main() async {
+  print(await load());
+} غير المتزامن">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Future وasync/await</h3>
+          <span class="lesson">&#9670; غير المتزامن</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>Future&lt;String&gt; load() async {
+  await Future.delayed(Duration(seconds: 1));
+  return 'تم';
+}
+void main() async {
+  print(await load());
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>Future نتيجة هتوصل بعدين، وawait بيستناها.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لطلبات الشبكة وقراءة الملفات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <h3 class="libcat" data-cat="Flutter">Flutter <span class="small">(٦)</span></h3>
+      <article class="codecard" data-cat="Flutter" data-s="statelesswidget widget ثابت مش بيتغير بعد ما يتبني. لأي جزء شكله بيعتمد على مدخلات ثابتة. class title extends statelesswidget {
+  const title({super.key});
+  @override
+  widget build(buildcontext c) =&gt; const text(&#x27;awlsatr&#x27;);
+} flutter">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">StatelessWidget</h3>
+          <span class="lesson">&#9670; Flutter</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Title extends StatelessWidget {
+  const Title({super.key});
+  @override
+  Widget build(BuildContext c) =&gt; const Text('awlsatr');
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>widget ثابت مش بيتغير بعد ما يتبني.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي جزء شكله بيعتمد على مدخلات ثابتة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <article class="codecard" data-cat="Flutter" data-s="statefulwidget وsetstate widget ليه حالة بتتغير، وsetstate بتعيد الرسم. لعداد أو أي قيمة بتتغير بالتفاعل. class counter extends statefulwidget {
+  const counter({super.key});
+  @override
+  state&lt;counter&gt; createstate() =&gt; _counterstate();
+}
+class _counterstate extends state&lt;counter&gt; {
+  int n = 0;
+  @override
+  widget build(buildcontext c) =&gt;
+    textbutton(onpressed: () =&gt; setstate(() =&gt; n++), child: text(&#x27;$n&#x27;));
+} flutter">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">StatefulWidget وsetState</h3>
+          <span class="lesson">&#9670; Flutter</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>class Counter extends StatefulWidget {
+  const Counter({super.key});
+  @override
+  State&lt;Counter&gt; createState() =&gt; _CounterState();
+}
+class _CounterState extends State&lt;Counter&gt; {
+  int n = 0;
+  @override
+  Widget build(BuildContext c) =&gt;
+    TextButton(onPressed: () =&gt; setState(() =&gt; n++), child: Text('$n'));
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>widget ليه حالة بتتغير، وsetState بتعيد الرسم.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعداد أو أي قيمة بتتغير بالتفاعل.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <article class="codecard" data-cat="Flutter" data-s="column وrow column بترتب فوق بعض، وrow جنب بعض. لأي تخطيط أساسي. column(
+  children: const [text(&#x27;أول&#x27;), text(&#x27;تاني&#x27;)],
+);
+row(children: const [icon(icons.star), text(&#x27;نجمة&#x27;)]); flutter">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Column وRow</h3>
+          <span class="lesson">&#9670; Flutter</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>Column(
+  children: const [Text('أول'), Text('تاني')],
+);
+Row(children: const [Icon(Icons.star), Text('نجمة')]);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>Column بترتب فوق بعض، وRow جنب بعض.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي تخطيط أساسي.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <article class="codecard" data-cat="Flutter" data-s="container صندوق بيتحكم في الحجم واللون والمسافات. لكارت أو خلفية أو مسافة. container(
+  padding: const edgeinsets.all(16),
+  color: colors.black12,
+  child: const text(&#x27;كارت&#x27;),
+); flutter">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Container</h3>
+          <span class="lesson">&#9670; Flutter</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>Container(
+  padding: const EdgeInsets.all(16),
+  color: Colors.black12,
+  child: const Text('كارت'),
+);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>صندوق بيتحكم في الحجم واللون والمسافات.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لكارت أو خلفية أو مسافة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <article class="codecard" data-cat="Flutter" data-s="listview قايمة بتتمرر بكفاءة حتى لو طويلة. لقايمة دروس أو عناصر كتير. listview.builder(
+  itemcount: lessons.length,
+  itembuilder: (c, i) =&gt; listtile(title: text(lessons[i])),
+); flutter">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">ListView</h3>
+          <span class="lesson">&#9670; Flutter</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>ListView.builder(
+  itemCount: lessons.length,
+  itemBuilder: (c, i) =&gt; ListTile(title: Text(lessons[i])),
+);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>قايمة بتتمرر بكفاءة حتى لو طويلة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقايمة دروس أو عناصر كتير.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <article class="codecard" data-cat="Flutter" data-s="navigator بينقل بين الشاشات ويرجّع. من قايمة لصفحة درس. navigator.push(
+  context,
+  materialpageroute(builder: (c) =&gt; const lessonpage()),
+);
+navigator.pop(context); flutter">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">Navigator</h3>
+          <span class="lesson">&#9670; Flutter</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>Navigator.push(
+  context,
+  MaterialPageRoute(builder: (c) =&gt; const LessonPage()),
+);
+Navigator.pop(context);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بينقل بين الشاشات ويرجّع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>من قايمة لصفحة درس.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الإعدادات">الإعدادات <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الإعدادات" data-s="pubspec.yaml ملف المشروع: اسم التطبيق والاعتماديات والأصول. لإضافة مكتبة أو خط أو صورة. dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+flutter:
+  assets:
+    - assets/logo.png الإعدادات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">pubspec.yaml</h3>
+          <span class="lesson">&#9670; الإعدادات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+flutter:
+  assets:
+    - assets/logo.png</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>ملف المشروع: اسم التطبيق والاعتماديات والأصول.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لإضافة مكتبة أو خط أو صورة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/dart.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس Dart &amp; Flutter</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/beshoy-blueprint/courses/html.html">الكورسات</a><a href="/beshoy-blueprint/roadmap.html">المسار</a><a href="/beshoy-blueprint/library.html">المكتبة</a><a href="/beshoy-blueprint/challenges.html">التحديات</a><a href="/beshoy-blueprint/projects.html">المشاريع</a><a href="/beshoy-blueprint/skills.html">مهاراتي</a><a href="/beshoy-blueprint/daily.html">تحدي اليوم</a><a href="/beshoy-blueprint/offline.html">أوفلاين</a><a href="/beshoy-blueprint/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/beshoy-blueprint/ask-code.html">اسأل عن كودك</a><a href="/beshoy-blueprint/newsletter.html">النشرة الأسبوعية</a><a href="/beshoy-blueprint/login.html">تسجيل الدخول</a><a href="/beshoy-blueprint/register.html">إنشاء حساب</a><a href="/beshoy-blueprint/account.html">شهاداتي</a><a href="/beshoy-blueprint/verify.html">التحقق من شهادة</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 awlsatr — by Beshoy Hosny.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<div id="awGate" class="awgate" hidden>
+  <div class="awgate-bd"></div>
+  <div class="awgate-card" role="dialog" aria-modal="true" aria-labelledby="awGateTitle" tabindex="-1">
+    <div class="awgate-logo" aria-hidden="true">awlsatr</div>
+    <h2 id="awGateTitle">أهلًا بيك في awlsatr</h2>
+    <p class="awgate-sub">سجّل دخولك تحفظ تقدمك ودرجاتك وشهادتك على أي جهاز.</p>
+    <div class="awgate-btns">
+      <a class="btn gold" href="/beshoy-blueprint/login.html">تسجيل الدخول</a>
+      <a class="btn ghost" href="/beshoy-blueprint/register.html">إنشاء حساب</a>
+    </div>
+    <button class="awgate-skip" type="button" id="awGateSkip">كمّل من غير حساب</button>
+  </div>
+</div>
+<style>
+#awGate.awgate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px}
+#awGate[hidden]{display:none}
+#awGate .awgate-bd{position:absolute;inset:0;background:rgba(6,10,22,.72);backdrop-filter:blur(6px)}
+#awGate .awgate-card{position:relative;width:min(420px,100%);background:#0F1524;border:1px solid rgba(124,92,252,.34);
+  border-radius:18px;padding:24px 20px 18px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.6);color:#E8ECF6}
+#awGate .awgate-logo{font-family:'Great Vibes',cursive;font-size:30px;color:#C4B5FD;line-height:1;margin-bottom:10px}
+#awGate h2{margin:0 0 8px;font-size:19px;line-height:1.6;color:#F3F5FB}
+#awGate .awgate-sub{margin:0 0 18px;font-size:12.5px;line-height:1.9;color:#9AA6BF}
+#awGate .awgate-btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#awGate .awgate-btns .btn{flex:1 1 140px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+#awGate .awgate-skip{margin-top:12px;background:none;border:0;color:#A9B6CC;font:inherit;font-size:12px;
+  text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 10px;min-height:40px;border-radius:8px}
+#awGate .awgate-skip:focus{outline:none}
+#awGate .awgate-skip:focus-visible{outline:2px solid rgba(124,92,252,.7);outline-offset:2px}
+#awGate .awgate-card:focus{outline:none}
+#awGate .awgate-skip:hover{color:#CBD5E1}
+@media(max-width:360px){
+  #awGate{padding:10px}
+  #awGate .awgate-card{padding:18px 14px 12px;border-radius:14px}
+  #awGate h2{font-size:17px}
+  #awGate .awgate-logo{font-size:26px}
+}
+@media print{#awGate{display:none!important}}
+</style>
+<script>
+(function () {
+  var KEY = 'awlsatr.welcome.v1';
+  var skipPages = ['/beshoy-blueprint/certificate.html', '/beshoy-blueprint/verify.html', '/beshoy-blueprint/login.html', '/beshoy-blueprint/register.html'];
+  var el = document.getElementById('awGate');
+  if (!el) return;
+  function seen() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return true; } }
+  function mark() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+  function signedIn() {
+    try { return !!(window.BH && BH.user && BH.user()); } catch (e) { return false; }
+  }
+  function hide() { el.hidden = true; document.documentElement.style.overflow = ''; }
+  function show() {
+    el.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    var card = el.querySelector('.awgate-card');
+    if (card) { try { card.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function boot() {
+    if (seen() || signedIn()) return;
+    if (skipPages.indexOf(location.pathname) >= 0) return;
+    setTimeout(show, 500);
+  }
+  var skip = document.getElementById('awGateSkip');
+  if (skip) skip.addEventListener('click', function () { mark(); hide(); });
+  el.addEventListener('click', function (e) {
+    if (e.target && e.target.classList && e.target.classList.contains('awgate-bd')) { mark(); hide(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!el.hidden && e.key === 'Escape') { mark(); hide(); }
+  });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
+
+<script src="/beshoy-blueprint/assets/course-lessons.js?v=06e4f5c5"></script>
+<script src="/beshoy-blueprint/assets/lesson-index.js?v=7e736549"></script>
+<script src="/beshoy-blueprint/assets/config.js?v=fac5c1d3"></script>
+<script src="/beshoy-blueprint/assets/auth.js?v=9abfa4f8"></script>
+<script src="/beshoy-blueprint/assets/app.js?v=c950cd78"></script>
+<script src="/beshoy-blueprint/assets/bp_nav.js"></script>
+</body>
+</html>

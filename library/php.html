@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة PHP — كل الأوامر والمفاهيم بالعربي</title>
+<meta name="description" content="مكتبة PHP على awlsatr: ١٥ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta name="theme-color" content="#08080B">
+<link rel="manifest" href="/beshoy-blueprint/manifest.webmanifest">
+<link rel="icon" href="/beshoy-blueprint/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/beshoy-blueprint/icons/icon-192.png">
+<link rel="stylesheet" href="/beshoy-blueprint/assets/style.css?v=29e66c6c">
+<link rel="canonical" href="https://awlsatr.vercel.app/library/php.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="awlsatr">
+<meta property="og:title" content="مكتبة PHP — كل الأوامر والمفاهيم بالعربي">
+<meta property="og:description" content="مكتبة PHP على awlsatr: ١٥ عنصر بشرح وكود جاهز للنسخ — بيعمل إيه وامتى تستخدمه.">
+<meta property="og:url" content="https://awlsatr.vercel.app/library/php.html">
+<meta property="og:image" content="https://awlsatr.vercel.app/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="l1GbLqO6gKyeshT5ocOyaZpPLc-JWwtTpxHZ7iXTADE">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/beshoy-blueprint/">
+      <span class="script">awlsatr</span>
+      <span class="bar"></span>
+      <span class="who"><b>AWLSATR</b><span>Learn to code, from the first line.</span></span>
+    </a>
+    <nav class="menu" id="mainMenu">
+      <a href="/beshoy-blueprint/">الرئيسية</a>
+      <a href="/beshoy-blueprint/courses.html">الكورسات</a>
+      <a href="/beshoy-blueprint/paths.html">المسارات</a>
+      <a href="/beshoy-blueprint/roadmap.html">المسار</a>
+      <a href="/beshoy-blueprint/library.html" class="on">المكتبة</a>
+      <a href="/beshoy-blueprint/challenges.html">التحديات</a>
+      <a href="/beshoy-blueprint/projects.html">المشاريع</a>
+      <a href="/beshoy-blueprint/dashboard.html">لوحتي</a>
+      <a href="/beshoy-blueprint/progress.html">تقدّمي</a>
+      <a href="/beshoy-blueprint/achievements.html">إنجازاتي</a>
+      <a href="/beshoy-blueprint/skills.html">مهاراتي</a>
+      <a href="/beshoy-blueprint/mistakes.html">أخطائي</a>
+      <a href="/beshoy-blueprint/works.html">أعمالي</a>
+      <a href="/beshoy-blueprint/about.html">عن المنصة</a>
+      <div class="navmore" id="navMore" hidden>
+        <button class="navmore-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navMoreList">المزيد <span aria-hidden="true">&#9662;</span></button>
+        <div class="navmore-list" id="navMoreList" hidden></div>
+      </div>
+    </nav>
+    <button class="bpburger" id="bpBurger" type="button" aria-expanded="false" aria-controls="bpMNav" aria-label="القائمة">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <div class="navcta">
+      <a class="offbadge" id="offBadge" href="/beshoy-blueprint/offline.html" hidden aria-label="التعلّم أوفلاين"><span class="ico2">&#8623;</span><span class="lbl">أوفلاين</span></a>
+      <button class="themebtn" id="themeBtn" type="button"><span class="ico">☀</span><span class="lbl">نهاري</span></button>
+      <span id="authSlot"><a class="btn gold" href="/beshoy-blueprint/register.html">اعمل حساب</a><a class="btn ghost sec" href="/beshoy-blueprint/login.html">سجّل دخول</a></span>
+    </div>
+  </div>
+  <div class="bpmnav" id="bpMNav" hidden>
+    <div class="bpmnavin">
+      <a href="/beshoy-blueprint/">الرئيسية</a>
+      <a href="/beshoy-blueprint/courses.html">الكورسات</a>
+      <a href="/beshoy-blueprint/paths.html">المسارات</a>
+      <a href="/beshoy-blueprint/roadmap.html">المسار</a>
+      <a href="/beshoy-blueprint/library.html" class="on">المكتبة</a>
+      <a href="/beshoy-blueprint/challenges.html">التحديات</a>
+      <a href="/beshoy-blueprint/projects.html">المشاريع</a>
+      <a href="/beshoy-blueprint/dashboard.html">لوحتي</a>
+      <a href="/beshoy-blueprint/progress.html">تقدّمي</a>
+      <a href="/beshoy-blueprint/achievements.html">إنجازاتي</a>
+      <a href="/beshoy-blueprint/skills.html">مهاراتي</a>
+      <a href="/beshoy-blueprint/mistakes.html">أخطائي</a>
+      <a href="/beshoy-blueprint/works.html">أعمالي</a>
+      <a href="/beshoy-blueprint/about.html">عن المنصة</a>
+      <div class="bpmnavauth">
+        <a class="btn gold" href="/beshoy-blueprint/register.html">اعمل حساب</a>
+        <a class="btn ghost" href="/beshoy-blueprint/login.html">سجّل دخول</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb" style="padding-top:26px"><a href="/beshoy-blueprint/">الرئيسية</a> / <a href="/beshoy-blueprint/library.html">المكتبة</a> / <span dir="ltr">PHP</span></div>
+  <section class="works-hero">
+    <div>
+      <span class="eyebrow">&#9670; المكتبة &#183; أساسيات الويب</span>
+      <h1 style="unicode-bidi:plaintext">مكتبة <span dir="ltr">PHP</span></h1>
+      <p>كورس PHP دروسه بتتنزل تدريجيًا، لكن المكتبة دي جاهزة من دلوقتي: أهم الأوامر والمفاهيم بشرحها وكود جاهز تنسخه وتجربه.</p>
+      <p class="small" style="margin-top:8px">مواقع وسيرفرات ديناميكية &#183; ١٥ عنصر في ٩ أقسام.</p>
+      <div class="herocta" style="margin-top:18px"><a class="btn gold" href="/beshoy-blueprint/courses/php.html">خطة كورس PHP</a><a class="btn ghost" href="/beshoy-blueprint/courses.html">كل الكورسات</a><a class="btn ghost" href="/beshoy-blueprint/library.html">&#8617; كل اللغات</a></div>
+    </div>
+    <div class="wstats">
+      <div><b>١٥</b><span>عنصر</span></div>
+      <div><b>٩</b><span>أقسام</span></div>
+      <div><b style="font-size:17px">دروسه بتتنزل تدريجيًا</b><span>دروسه بتتنزل تدريجيًا</span></div>
+    </div>
+  </section>
+
+  <section class="libsec show" id="libSec">
+    <div class="libhead">
+      <h2>كل عناصر <span dir="ltr">PHP</span></h2>
+      <span class="libtag">مرجع</span>
+      <span class="libcount" id="libCount">١٥ عنصر</span>
+    </div>
+    <div class="toolbar">
+      <div class="search"><span style="color:#8A8A99">&#9906;</span><input id="lq" type="search" placeholder="دوّر باسم العنصر أو بأي كلمة في الشرح"></div>
+    </div>
+    <div class="filters" id="libCats"><span class="chip on" data-cat="all">الكل</span><span class="chip" data-cat="الأساسيات">الأساسيات</span><span class="chip" data-cat="البيانات">البيانات</span><span class="chip" data-cat="الدوال">الدوال</span><span class="chip" data-cat="التنظيم">التنظيم</span><span class="chip" data-cat="الفورم">الفورم</span><span class="chip" data-cat="التحقق">التحقق</span><span class="chip" data-cat="الحساب">الحساب</span><span class="chip" data-cat="قواعد البيانات">قواعد البيانات</span><span class="chip" data-cat="الأمان">الأمان</span></div>
+    <div class="codelist">
+      <h3 class="libcat" data-cat="الأساسيات">الأساسيات <span class="small">(٤)</span></h3>
+      <article class="codecard" data-cat="الأساسيات" data-s="وسم &lt;?php بداية كود php في الملف؛ كل حاجة بره الوسم بتطلع كنص html. في أي ملف .php، ويفضل الوسم في آخر الملف من غير إغلاق. &lt;?php
+echo &quot;أهلاً&quot;; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">وسم &lt;?php</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+echo "أهلاً";</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بداية كود PHP في الملف؛ كل حاجة بره الوسم بتطلع كنص HTML.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>في أي ملف .php، ويفضل الوسم في آخر الملف من غير إغلاق.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="echo وprint بيطبع نص أو متغير في الصفحة. لعرض البيانات للمستخدم. &lt;?php
+echo &quot;أهلاً &quot; . $name;
+echo &quot;&lt;br&gt;&quot;; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">echo وprint</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+echo "أهلاً " . $name;
+echo "&lt;br&gt;";</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيطبع نص أو متغير في الصفحة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعرض البيانات للمستخدم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="المتغيرات $ متغيرات php بتبدأ بعلامة $ من غير تعريف نوع. لأي قيمة هتتغير أثناء التنفيذ. &lt;?php
+$name = &quot;beshoy&quot;;
+$age = 22; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المتغيرات $</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+$name = "Beshoy";
+$age = 22;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>متغيرات PHP بتبدأ بعلامة $ من غير تعريف نوع.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي قيمة هتتغير أثناء التنفيذ.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <article class="codecard" data-cat="الأساسيات" data-s="النصوص والدمج النص بين علامات تنصيص، والدمج بـ. أو بالمتغير جوه &quot;&quot; مزدوجة. لبناء رسائل فيها قيم متغيرة. &lt;?php
+$msg = &quot;أهلاً $name&quot;;
+$msg2 = &#x27;أهلاً &#x27; . $name; الأساسيات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">النصوص والدمج</h3>
+          <span class="lesson">&#9670; الأساسيات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+$msg = "أهلاً $name";
+$msg2 = 'أهلاً ' . $name;</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>النص بين علامات تنصيص، والدمج بـ. أو بالمتغير جوه "" مزدوجة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لبناء رسائل فيها قيم متغيرة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <h3 class="libcat" data-cat="البيانات">البيانات <span class="small">(٢)</span></h3>
+      <article class="codecard" data-cat="البيانات" data-s="المصفوفات array مصفوفة عادية بفهارس رقمية أو مصفوفة بمفاتيح (assoc). لقايمة قيم أو سجل بيانات زي اسم وميلاد. &lt;?php
+$langs = [&quot;html&quot;, &quot;css&quot;];
+$user = [&quot;name&quot; =&gt; &quot;beshoy&quot;, &quot;age&quot; =&gt; 22];
+echo $user[&quot;name&quot;]; البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">المصفوفات array</h3>
+          <span class="lesson">&#9670; البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+$langs = ["HTML", "CSS"];
+$user = ["name" =&gt; "Beshoy", "age" =&gt; 22];
+echo $user["name"];</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>مصفوفة عادية بفهارس رقمية أو مصفوفة بمفاتيح (assoc).</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقايمة قيم أو سجل بيانات زي اسم وميلاد.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <article class="codecard" data-cat="البيانات" data-s="foreach بيلف على عناصر المصفوفة واحد واحد. لعرض قايمة دروس أو صفوف بيانات. &lt;?php
+foreach ($langs as $lang) {
+  echo &quot;&lt;li&gt;$lang&lt;/li&gt;&quot;;
+} البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">foreach</h3>
+          <span class="lesson">&#9670; البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+foreach ($langs as $lang) {
+  echo "&lt;li&gt;$lang&lt;/li&gt;";
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيلف على عناصر المصفوفة واحد واحد.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لعرض قايمة دروس أو صفوف بيانات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الدوال">الدوال <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الدوال" data-s="الدوال function بلوك كود ليه اسم ومدخلات ومخرج. لأي منطق هيتكرر في أكتر من مكان. &lt;?php
+function add($a, $b) {
+  return $a + $b;
+}
+echo add(2, 3); الدوال">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الدوال function</h3>
+          <span class="lesson">&#9670; الدوال</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+function add($a, $b) {
+  return $a + $b;
+}
+echo add(2, 3);</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بلوك كود ليه اسم ومدخلات ومخرج.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي منطق هيتكرر في أكتر من مكان.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التنظيم">التنظيم <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="التنظيم" data-s="include وrequire بيضم ملف php تاني جوه الصفحة. لهيدر وفوتر وقاعدة بيانات مشتركة. &lt;?php
+require __dir__ . &#x27;/db.php&#x27;;
+include &#x27;header.php&#x27;; التنظيم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">include وrequire</h3>
+          <span class="lesson">&#9670; التنظيم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+require __DIR__ . '/beshoy-blueprint/db.php';
+include 'header.php';</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيضم ملف PHP تاني جوه الصفحة.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لهيدر وفوتر وقاعدة بيانات مشتركة.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الفورم">الفورم <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الفورم" data-s="بيانات الفورم $_post بيستقبل القيم اللي المستخدم بعتها بطريقة post. لتسجيل الدخول أو أي فورم إدخال. &lt;?php
+$name = $_post[&#x27;name&#x27;] ?? &#x27;&#x27;;
+if ($name === &#x27;&#x27;) {
+  echo &#x27;الاسم مطلوب&#x27;;
+} الفورم">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">بيانات الفورم $_POST</h3>
+          <span class="lesson">&#9670; الفورم</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+$name = $_POST['name'] ?? '';
+if ($name === '') {
+  echo 'الاسم مطلوب';
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيستقبل القيم اللي المستخدم بعتها بطريقة POST.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتسجيل الدخول أو أي فورم إدخال.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <h3 class="libcat" data-cat="التحقق">التحقق <span class="small">(٣)</span></h3>
+      <article class="codecard" data-cat="التحقق" data-s="isset وempty isset بتتأكد إن المتغير موجود، وempty إن قيمته فاضية. قبل استخدام أي قيمة جايه من المستخدم. &lt;?php
+if (isset($_post[&#x27;email&#x27;]) &amp;&amp; !empty($_post[&#x27;email&#x27;])) {
+  echo &#x27;تمام&#x27;;
+} التحقق">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">isset وempty</h3>
+          <span class="lesson">&#9670; التحقق</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+if (isset($_POST['email']) &amp;&amp; !empty($_POST['email'])) {
+  echo 'تمام';
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>isset بتتأكد إن المتغير موجود، وempty إن قيمته فاضية.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>قبل استخدام أي قيمة جايه من المستخدم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <article class="codecard" data-cat="التحقق" data-s="?? (null coalescing) بيرجع القيمة اليمين لو الشمال مش موجودة أو null. لقيمة افتراضية من غير تحذيرات. &lt;?php
+$page = $_get[&#x27;page&#x27;] ?? &#x27;home&#x27;; التحقق">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">?? (null coalescing)</h3>
+          <span class="lesson">&#9670; التحقق</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+$page = $_GET['page'] ?? 'home';</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيرجع القيمة اليمين لو الشمال مش موجودة أو null.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لقيمة افتراضية من غير تحذيرات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <article class="codecard" data-cat="التحقق" data-s="filter_var بيتحقق من صحة إيميل أو رابط أو رقم. قبل تخزين أو إرسال بيانات المستخدم. &lt;?php
+if (filter_var($email, filter_validate_email)) {
+  echo &#x27;إيميل صحيح&#x27;;
+} التحقق">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">filter_var</h3>
+          <span class="lesson">&#9670; التحقق</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
+  echo 'إيميل صحيح';
+}</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيتحقق من صحة إيميل أو رابط أو رقم.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>قبل تخزين أو إرسال بيانات المستخدم.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الحساب">الحساب <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الحساب" data-s="الجلسات session بتخزّن بيانات المستخدم بين الصفحات على السيرفر. لتسجيل الدخول وسلة المشتريات. &lt;?php
+session_start();
+$_session[&#x27;user_id&#x27;] = 7;
+echo $_session[&#x27;user_id&#x27;]; الحساب">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">الجلسات session</h3>
+          <span class="lesson">&#9670; الحساب</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+session_start();
+$_SESSION['user_id'] = 7;
+echo $_SESSION['user_id'];</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بتخزّن بيانات المستخدم بين الصفحات على السيرفر.</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لتسجيل الدخول وسلة المشتريات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <h3 class="libcat" data-cat="قواعد البيانات">قواعد البيانات <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="قواعد البيانات" data-s="pdo والاستعلامات اتصال آمن بقاعدة البيانات باستعلامات مجهّزة (prepared). لأي قراءة أو كتابة في قاعدة البيانات. &lt;?php
+$pdo = new pdo(&#x27;mysql:host=localhost;dbname=app&#x27;, $u, $p);
+$st = $pdo-&gt;prepare(&#x27;select * from users where id = ?&#x27;);
+$st-&gt;execute([7]);
+$user = $st-&gt;fetch(); قواعد البيانات">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">PDO والاستعلامات</h3>
+          <span class="lesson">&#9670; قواعد البيانات</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+$pdo = new PDO('mysql:host=localhost;dbname=app', $u, $p);
+$st = $pdo-&gt;prepare('SELECT * FROM users WHERE id = ?');
+$st-&gt;execute([7]);
+$user = $st-&gt;fetch();</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>اتصال آمن بقاعدة البيانات باستعلامات مجهّزة (prepared).</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي قراءة أو كتابة في قاعدة البيانات.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+      <h3 class="libcat" data-cat="الأمان">الأمان <span class="small">(١)</span></h3>
+      <article class="codecard" data-cat="الأمان" data-s="htmlspecialchars بيمنع تنفيذ html جاي من المستخدم (xss). لأي نص خارج من المستخدم قبل عرضه. &lt;?php
+echo htmlspecialchars($comment, ent_quotes, &#x27;utf-8&#x27;); الأمان">
+        <div class="cchead">
+          <h3 dir="ltr" style="font-family:Mono,monospace;unicode-bidi:plaintext">htmlspecialchars</h3>
+          <span class="lesson">&#9670; الأمان</span>
+          <button class="copybtn" type="button" data-copy><span class="ci">&#10697;</span><span class="cl">نسخ</span></button>
+        </div>
+        <pre class="code" dir="ltr"><code>&lt;?php
+echo htmlspecialchars($comment, ENT_QUOTES, 'UTF-8');</code></pre>
+        <div class="expl">
+          <div><span class="k">بيعمل إيه</span><p>بيمنع تنفيذ HTML جاي من المستخدم (XSS).</p></div>
+          <div><span class="k">امتى تستخدمه</span><p>لأي نص خارج من المستخدم قبل عرضه.</p></div>
+        </div>
+        <div style="padding:0 18px 16px"><a class="small" href="/beshoy-blueprint/courses/php.html" style="color:var(--gold-l);font-weight:800">&#9670; صفحة كورس PHP</a></div>
+      </article>
+    </div>
+    <p class="small" id="lempty" style="display:none;text-align:center;padding:36px 0">مفيش عنصر بالكلمة دي. جرّب كلمة تانية.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="sig">Beshoy Hosny</span><p style="margin-top:8px">منصة تعليم برمجة بالعربي، من الصفر لحد ما تكتب كود لوحدك.</p></div>
+      <div><h4>المنصة</h4><a href="/beshoy-blueprint/courses/html.html">الكورسات</a><a href="/beshoy-blueprint/roadmap.html">المسار</a><a href="/beshoy-blueprint/library.html">المكتبة</a><a href="/beshoy-blueprint/challenges.html">التحديات</a><a href="/beshoy-blueprint/projects.html">المشاريع</a><a href="/beshoy-blueprint/skills.html">مهاراتي</a><a href="/beshoy-blueprint/daily.html">تحدي اليوم</a><a href="/beshoy-blueprint/offline.html">أوفلاين</a><a href="/beshoy-blueprint/works.html">أعمالي</a></div>
+      <div><h4>حسابك</h4><a href="/beshoy-blueprint/ask-code.html">اسأل عن كودك</a><a href="/beshoy-blueprint/newsletter.html">النشرة الأسبوعية</a><a href="/beshoy-blueprint/login.html">تسجيل الدخول</a><a href="/beshoy-blueprint/register.html">إنشاء حساب</a><a href="/beshoy-blueprint/account.html">شهاداتي</a><a href="/beshoy-blueprint/verify.html">التحقق من شهادة</a></div>
+      <div><h4>تواصل</h4><a href="mailto:beshoyhosny83@gmail.com">beshoyhosny83@gmail.com</a><a href="tel:+201551454381">+20 155 145 4381</a><a href="https://portfolio-alpha-ivory-45.vercel.app/" target="_blank" rel="noopener">البورتفوليو</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 awlsatr — by Beshoy Hosny.</span><span>صُمم وطُوّر بواسطة بيشوي حسني</span></div>
+  </div>
+</footer>
+
+<div id="awGate" class="awgate" hidden>
+  <div class="awgate-bd"></div>
+  <div class="awgate-card" role="dialog" aria-modal="true" aria-labelledby="awGateTitle" tabindex="-1">
+    <div class="awgate-logo" aria-hidden="true">awlsatr</div>
+    <h2 id="awGateTitle">أهلًا بيك في awlsatr</h2>
+    <p class="awgate-sub">سجّل دخولك تحفظ تقدمك ودرجاتك وشهادتك على أي جهاز.</p>
+    <div class="awgate-btns">
+      <a class="btn gold" href="/beshoy-blueprint/login.html">تسجيل الدخول</a>
+      <a class="btn ghost" href="/beshoy-blueprint/register.html">إنشاء حساب</a>
+    </div>
+    <button class="awgate-skip" type="button" id="awGateSkip">كمّل من غير حساب</button>
+  </div>
+</div>
+<style>
+#awGate.awgate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px}
+#awGate[hidden]{display:none}
+#awGate .awgate-bd{position:absolute;inset:0;background:rgba(6,10,22,.72);backdrop-filter:blur(6px)}
+#awGate .awgate-card{position:relative;width:min(420px,100%);background:#0F1524;border:1px solid rgba(124,92,252,.34);
+  border-radius:18px;padding:24px 20px 18px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.6);color:#E8ECF6}
+#awGate .awgate-logo{font-family:'Great Vibes',cursive;font-size:30px;color:#C4B5FD;line-height:1;margin-bottom:10px}
+#awGate h2{margin:0 0 8px;font-size:19px;line-height:1.6;color:#F3F5FB}
+#awGate .awgate-sub{margin:0 0 18px;font-size:12.5px;line-height:1.9;color:#9AA6BF}
+#awGate .awgate-btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#awGate .awgate-btns .btn{flex:1 1 140px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+#awGate .awgate-skip{margin-top:12px;background:none;border:0;color:#A9B6CC;font:inherit;font-size:12px;
+  text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 10px;min-height:40px;border-radius:8px}
+#awGate .awgate-skip:focus{outline:none}
+#awGate .awgate-skip:focus-visible{outline:2px solid rgba(124,92,252,.7);outline-offset:2px}
+#awGate .awgate-card:focus{outline:none}
+#awGate .awgate-skip:hover{color:#CBD5E1}
+@media(max-width:360px){
+  #awGate{padding:10px}
+  #awGate .awgate-card{padding:18px 14px 12px;border-radius:14px}
+  #awGate h2{font-size:17px}
+  #awGate .awgate-logo{font-size:26px}
+}
+@media print{#awGate{display:none!important}}
+</style>
+<script>
+(function () {
+  var KEY = 'awlsatr.welcome.v1';
+  var skipPages = ['/beshoy-blueprint/certificate.html', '/beshoy-blueprint/verify.html', '/beshoy-blueprint/login.html', '/beshoy-blueprint/register.html'];
+  var el = document.getElementById('awGate');
+  if (!el) return;
+  function seen() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return true; } }
+  function mark() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+  function signedIn() {
+    try { return !!(window.BH && BH.user && BH.user()); } catch (e) { return false; }
+  }
+  function hide() { el.hidden = true; document.documentElement.style.overflow = ''; }
+  function show() {
+    el.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    var card = el.querySelector('.awgate-card');
+    if (card) { try { card.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function boot() {
+    if (seen() || signedIn()) return;
+    if (skipPages.indexOf(location.pathname) >= 0) return;
+    setTimeout(show, 500);
+  }
+  var skip = document.getElementById('awGateSkip');
+  if (skip) skip.addEventListener('click', function () { mark(); hide(); });
+  el.addEventListener('click', function (e) {
+    if (e.target && e.target.classList && e.target.classList.contains('awgate-bd')) { mark(); hide(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!el.hidden && e.key === 'Escape') { mark(); hide(); }
+  });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
+
+<script src="/beshoy-blueprint/assets/course-lessons.js?v=06e4f5c5"></script>
+<script src="/beshoy-blueprint/assets/lesson-index.js?v=7e736549"></script>
+<script src="/beshoy-blueprint/assets/config.js?v=fac5c1d3"></script>
+<script src="/beshoy-blueprint/assets/auth.js?v=9abfa4f8"></script>
+<script src="/beshoy-blueprint/assets/app.js?v=c950cd78"></script>
+<script src="/beshoy-blueprint/assets/bp_nav.js"></script>
+</body>
+</html>

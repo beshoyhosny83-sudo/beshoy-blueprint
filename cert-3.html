@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شهادة — تصميم ٣ (حديث فخم)</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#05070F;font-family:"Segoe UI",Tahoma,system-ui,sans-serif;padding:18px 10px 40px;
+       display:flex;justify-content:center;color:#EAF0FF}
+  .sheet{width:100%;max-width:860px;border-radius:26px;padding:2px;
+         background:linear-gradient(135deg,#7C5CFC,#38BDF8 45%,#22C55E 100%);
+         box-shadow:0 30px 90px rgba(56,189,248,.18)}
+  .inner{border-radius:24px;background:radial-gradient(120% 120% at 85% 0%,rgba(124,92,252,.35),transparent 55%),
+         radial-gradient(120% 120% at 0% 100%,rgba(56,189,248,.28),transparent 55%),#080D1C;
+         padding:26px 22px 28px;backdrop-filter:blur(6px)}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .brand{font-size:10.5px;letter-spacing:3px;color:#9FD9FF;font-weight:800}
+  .chip{font-size:10px;padding:5px 12px;border-radius:99px;border:1px solid rgba(124,92,252,.5);
+        background:rgba(124,92,252,.16);color:#C9B8FF;font-weight:700}
+  h1{font-size:clamp(23px,5.4vw,36px);margin:20px 0 4px;font-weight:800;line-height:1.35;
+     background:linear-gradient(90deg,#fff,#C9B8FF 55%,#9FD9FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:10px;letter-spacing:5px;color:#7F8CB0;margin-bottom:20px}
+  .lead{font-size:12.5px;color:#A9B6D6;line-height:2}
+  .name{font-size:clamp(26px,7vw,42px);font-weight:800;color:#fff;margin:14px 0 2px;letter-spacing:.5px}
+  .nameen{font-size:10.5px;letter-spacing:5px;color:#8FD3FF;margin-bottom:6px}
+  .course{margin-top:18px;display:inline-block;padding:8px 16px;border-radius:99px;font-size:12.5px;font-weight:700;
+          background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.3);color:#BFEBFF}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}
+  .cell{border-radius:14px;padding:10px 12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
+  .cell small{display:block;font-size:9.5px;color:#7F8CB0;letter-spacing:1px;margin-bottom:4px}
+  .cell b{font-size:12px;color:#EAF0FF}
+  .foot{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+  .sig{min-width:140px}
+  .sig .line{font-size:19px;color:#C9B8FF;font-family:Georgia,serif}
+  .sig .r{height:1px;background:linear-gradient(90deg,#7C5CFC,#38BDF8);margin:7px 0 5px}
+  .sig small{font-size:9px;color:#7F8CB0}
+  .seal{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;
+        color:#EAF0FF;background:conic-gradient(from 0deg,#7C5CFC,#38BDF8,#22C55E,#7C5CFC);padding:2px}
+  .seal span{width:100%;height:100%;border-radius:50%;background:#080D1C;display:grid;place-items:center;text-align:center;line-height:1.3}
+  .qr{width:82px;height:82px;background:#fff;border-radius:12px;padding:5px}
+  .qr img{width:100%;height:100%;display:block}
+  .note{font-size:9.5px;color:#6B7896;margin-top:16px;line-height:1.9}
+  @media(max-width:520px){.inner{padding:18px 14px 22px}.grid{grid-template-columns:1fr}.foot{justify-content:center}.note{text-align:center}}
+</style>
+</head>
+<body>
+<div class="sheet"><div class="inner">
+  <div class="top">
+    <div class="brand">BESHOY HOSNY FOR PROGRAMMING</div>
+    <div class="chip">CERTIFICATE OF COMPLETION</div>
+  </div>
+  <h1>شهادة إتمام محتوى تعليمي</h1>
+  <div class="sub">CERTIFICATE OF COMPLETION</div>
+  <p class="lead">تشهد منصة بيشوي حسني فور بروجرامنج بأن</p>
+  <div class="name">بيشوي حسني بشارة</div>
+  <div class="nameen">BESHOY HOSNY BESHARA</div>
+  <span class="course">أتم دراسة كورس HTML كامل بالعربي واجتاز الاختبار النهائي</span>
+  <div class="grid">
+    <div class="cell"><small>رقم الشهادة</small><b dir="ltr">BH-HTML-2026-0001</b></div>
+    <div class="cell"><small>الحالة</small><b>سارية</b></div>
+    <div class="cell"><small>تاريخ الإصدار (ميلادي)</small><b>٢٨ ديسمبر ٢٠٢٦</b></div>
+    <div class="cell"><small>تاريخ الإصدار (هجري)</small><b>١٩ رجب ١٤٤٨ هـ</b></div>
+  </div>
+  <div class="foot">
+    <div class="sig"><div class="line">Beshoy Hosny</div><div class="r"></div><small>المؤسس — منصة بيشوي حسني فور بروجرامنج</small></div>
+    <div class="seal"><span>BH<br>2026</span></div>
+    <div class="qr" id="qr"></div>
+  </div>
+  <p class="note">شهادة إتمام محتوى تعليمي — ليست شهادة أكاديمية · للتحقق: منصة بيشوي حسني فور بروجرامنج — صفحة التحقق</p>
+</div></div>
+<script src="/beshoy-blueprint/assets/qrcode.js"></script>
+<script>
+(function(){try{var m=qrcode(0,'M');m.addData(location.origin+'/beshoy-blueprint/verify.html?no=BH-HTML-2026-0001&demo=1');m.make();
+document.getElementById('qr').innerHTML='<img alt="QR" src="'+m.createDataURL(5,2)+'">';}catch(e){}})();
+</script>
+</body>
+</html>
